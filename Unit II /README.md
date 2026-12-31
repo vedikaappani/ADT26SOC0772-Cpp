@@ -1,129 +1,75 @@
-# Unit 2
+# Unit 2 – Classes, Objects and Constructors in C++
 
+## 📚 Overview
 
-# Experiment 1: Employee class with construtors 
+This unit introduces the fundamental concepts of Object-Oriented Programming (OOP) in C++, focusing on classes, objects, constructors, and member functions.
 
-#include <iostream>
-#include <string>
-using namespace std;
+## 📌 Topics Covered
 
-class Employee {
-private:
-    int empId;
-    string name;
-    float basicSalary;
-    float bonus;
-    float totalSalary;
+### 1. Classes and Objects
+- Introduction to classes and objects.
+- Defining a class.
+- Creating objects.
+- Data members and member functions.
+- Access specifiers: public, private and protected.
 
-public:
-    // Default Constructor
-    Employee() : empId(0), name("Unknown"), basicSalary(0), bonus(0), totalSalary(0) {
-        cout << "Default constructor called" << endl;
-    }
+### 2. Member Functions
+- Defining member functions inside a class.
+- Defining member functions outside a class.
+- Scope resolution operator (`::`).
+- Accessing class members through objects.
 
-    // Parameterized Constructor
-    Employee(int id, string n, float salary, float b) {
-        empId = id;
-        name = n;
-        basicSalary = salary;
-        bonus = b;
-        calculateTotalSalary();
-        cout << "Parameterized constructor called" << endl;
-    }
+### 3. Constructors
+- Introduction to constructors.
+- Default constructor.
+- Parameterized constructor.
+- Copy constructor.
+- Constructor overloading.
+- Constructor execution.
 
-    // Member Function to calculate total salary
-    void calculateTotalSalary() {
-        totalSalary = basicSalary + bonus;
-    }
+### 4. Destructors
+- Introduction to destructors.
+- Destructor declaration and definition.
+- Destructor execution.
+- Object destruction.
 
-    // Display Function
-    void display() const {
-        cout << "Employee ID: " << empId << endl;
-        cout << "Name: " << name << endl;
-        cout << "Basic Salary: " << basicSalary << endl;
-        cout << "Bonus: " << bonus << endl;
-        cout << "Total Salary: " << totalSalary << endl;
-    }
-};
+### 5. Static Members
+- Static data members.
+- Static member functions.
+- Sharing data between objects.
 
-int main() {
-    // Creating object using default constructor
-    Employee emp1;
-    emp1.display();
+## 💻 Technologies Used
 
-    // Creating object using parameterized constructor
-    Employee emp2(101, "John Doe", 50000, 10000);
-    emp2.display();
+- Programming Language: C++
+- IDE: Visual Studio Code
+- Compiler: GCC / G++
 
-    return 0;
-}
+## 🎯 Learning Outcomes
 
+- Understand classes and objects.
+- Create and use member functions.
+- Implement different types of constructors.
+- Understand constructor overloading.
+- Use destructors to manage object cleanup.
+- Apply static members in C++ programs.
 
-# Experiment 2: Book class with copy constructor 
+## 📂 Programs Included
 
-#include <iostream>
-#include <string>
-using namespace std;
+- Class and object programs.
+- Member function examples.
+- Default constructor.
+- Parameterized constructor.
+- Copy constructor.
+- Constructor overloading.
+- Destructor programs.
+- Static member examples.
 
-class Book {
-private:
-    int bookId;
-    string title;
-    string author;
-    float price;
-    static int bookCount;
+## 👩‍💻 Author
 
-public:
-    // Parameterized Constructor with Default Arguments
-    Book(int id = 0, string t = "Unknown", string a = "Unknown", float p = 0.0) {
-        bookId = id;
-        title = t;
-        author = a;
-        price = p;
-        bookCount++;
-        cout << "Book created. Total books: " << bookCount << endl;
-    }
+**Vedika Appani**  
+B.Tech – CSE (Data Engineering)  
+MIT ADT University
 
-    // Copy Constructor
-    Book(const Book &b) {
-        bookId = b.bookId;
-        title = b.title;
-        author = b.author;
-        price = b.price;
-        bookCount++;
-        cout << "Book copied. Total books: " << bookCount << endl;
-    }
+---
 
-    // Destructor
-    ~Book() {
-        bookCount--;
-        cout << "Book destroyed. Total books: " << bookCount << endl;
-    }
-
-    // Display Function
-    void display() const {
-        cout << "Book ID: " << bookId << endl;
-        cout << "Title: " << title << endl;
-        cout << "Author: " << author << endl;
-        cout << "Price: " << price << endl;
-    }
-
-    // Static Member Function
-    static int getBookCount() {
-        return bookCount;
-    }
-};
-
-// Initializing static data member
-int Book::bookCount = 0;
-
-int main() {
-    Book b1(101, "C++ Programming", "Bjarne Stroustrup", 4500);
-    b1.display();
-
-    Book b2(b1);
-    b2.display();
-
-    cout << "Total books: " << Book::getBookCount() << endl;
-    return 0;
-}
+⭐ This repository is part of my C++ programming learning journey.
