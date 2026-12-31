@@ -1,82 +1,50 @@
-practice cpp
+# C++ Practice Programs
 
-# 1. Hello world 
+## 📚 Overview
 
-#include<iostream>
-using namepace std;
-int main()
-{
-cout<<"hello world";
-return 0;
-}
+This folder contains C++ practice programs written to improve programming skills, logical thinking, and problem-solving abilities.
 
-# 2. addition
+## 📌 Topics Practised
 
-#include<iostream>
-using namespace std;
-int main()
-{
-int a,b,sum;
-cout<<"enter value for a and b:";
-cin>>a>>b;
-sum=a+b;
-cout<<"sum of this is:"<<sum;
-return 0;
-}
+- Basic C++ Syntax
+- Variables and Data Types
+- Input and Output
+- Arithmetic Operations
+- Conditional Statements
+- Loops
+- Arrays
+- Strings
+- Functions
+- Classes and Objects
+- Member Functions
+- Constructors
+- Inheritance
+- Pointers
+- Polymorphism
+- Function and Operator Overloading
+- Templates
+- Exception Handling
 
-# 3. swapping 
+## 🎯 Objectives
 
-#include<iostream>
-using namespace std;
-int main()
-{
-int a,b,c=0;
-cout<<"enter values for a and b:";
-cin>>a>>b;
-cout<<"before swapping:"<<"a="<<a<<"b="<<b<<endl;
-c=a;
-a=b;
-b=c;
-cout<<"after swapping"<<"a="<<a<<endl;
-cout<<"b="<<b<<endl;
-return 0;
+- Strengthen C++ programming fundamentals.
+- Practise different programming concepts.
+- Improve logical thinking.
+- Understand Object-Oriented Programming.
+- Develop coding confidence through regular practice.
 
-# 4. car
+## 💻 Technologies Used
 
-#include<iostream>
-#include<string>
-using namespace std;
-class Car
-{
-public:
-string brand;
-string model;
-string color;
-float engine;
-int seat;
-};
-int main()
-{
-Car Car1;
-Car1.brand="toyota";
-Car1.model="innova Crysta";
-Car1.color="pink";
-Car1.engine=2.4;
-Car1.seat=7;
+- Language: C++
+- IDE: Visual Studio Code
+- Compiler: GCC / G++
 
-cout<<Car1.brand<<" "<<Car1.model<<" "<<Car1.color<<" "<<endl;
-return 0;
-}
+## 👩‍💻 Author
 
-# 5. profile
+**Vedika Appani**  
+B.Tech – CSE (Data Engineering)  
+MIT ADT University
 
-#include<iostream>
-using namespace std;
-int main()
-{
-cout<<"vedika\n";
-cout<<"44\n";
-cout<<"SOC 16\n";
-cout<<"B\n";
-return 0;
-}
+---
+
+⭐ Learning, practising and improving one program at a time!
